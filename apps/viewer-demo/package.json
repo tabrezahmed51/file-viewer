@@ -15,7 +15,7 @@
     "@file-viewer/vue3": "workspace:2.2.4",
     "@lucide/vue": "^1.17.0",
     "qs": "^6.17.1",
-    "vue": "^3.0.1"
+    "vue": "^3.0.2"
   },
   "devDependencies": {
     "@types/node": "^25.9.2",
@@ -31,7 +31,7 @@
     "react-dom": "^19.2.7",
     "stream-browserify": "^3.0.0",
     "typescript": "^6.0.3",
-    "vite": "^8.2.4",
+    "vite": "^8.2.6",
     "vue-tsc": "^3.3.4"
   }
 }
